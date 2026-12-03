@@ -4,7 +4,7 @@ Xilòfon escolar de 25 làmines robotitzat
 
 <img src="Imatges/Xilofon.png" width="300/" /> <img src="Imatges/Xilofon2.jpg" width="400/" />
 
-[Vídeo del funcionament del Xilòfon es pot baixar de ](https://github.com/maynej/Xilofon-robotic/tree/main/Imatges/XilofonVideo.mp4)
+[Vídeo del funcionament del Xilòfon es pot baixar desde ](https://github.com/maynej/Xilofon-robotic/tree/main/Imatges/)
 
 <img src="Imatges/UnderConstruction.png" width="100" />
 
