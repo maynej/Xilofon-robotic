@@ -14,7 +14,7 @@ La documentació està [en PDF](https://github.com/maynej/Xilofon-robotic/tree/m
   
 Descripció         | Imatge          | Arxiu STL    
 ------------- | ------------- | ------------- 
-Ansa |![](Imatges/Ansa.png) | [Ansa](STL/Ansa131.stl)
+Ansa |![](Imatges/Ansa.jpg) | [Ansa](STL/Ansa131.stl)
 Bola Baqueta |![](Imatges/Bola.png) | [Bola Baqueta](STL/Bola.stl)
 Colze Baqueta |![](Imatges/ColzePica.png) | [Colze Baqueta](STL/ColzePica.stl)
 Braç |![](Imatges/Braç.png) | [Braç](STL/Braç.stl)
