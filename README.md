@@ -22,3 +22,6 @@ Suport Baqueta |![](Imatges/SuportBaqueta.png) | [Suport Baqueta](STL/SuportBaqu
  
 ## Llicència
 Creative Commons Attribution-NoComercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)  <img src="Imatges/CC.png" width="100" />
+
+## QR
+<img src="Imatges/QR.png" width="100" />
