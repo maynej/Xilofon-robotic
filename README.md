@@ -8,7 +8,7 @@ Colaboració en el projecte creat per Jordi Gort, professor apasionat per l'educ
 
 Realitzat per [Jordi Mayné](https://github.com/maynej) des de Mechatronic Study maynejordi@hotmail.com <img src="Imatges/Logo3senseFons.png" width="50" />
 
-La documentació està [en PDF](https://github.com/maynej/Xilofon-robotic/tree/main/DOC/). També amb llengua castellana.
+La documentació estarà [en PDF](https://github.com/maynej/Xilofon-robotic/tree/main/DOC/). També amb llengua castellana.
 
 # Arxius per imprimir 
   
