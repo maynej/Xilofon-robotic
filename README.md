@@ -2,11 +2,10 @@
 
 Xilòfon escolar de 25 làmines robotitzat
 
-Colaboració en el projecte creat per Jordi Gort, professor apasionat per l'educació dels infants.
-
 <img src="Imatges/Xilofon.png" width="200" /> 
 
-Realitzat per [Jordi Mayné](https://github.com/maynej) des de Mechatronic Study maynejordi@hotmail.com <img src="Imatges/Logo3senseFons.png" width="50" />
+Colaboració en el projecte creat per Jordi Gort, professor apasionat per l'educació dels infants.
+[Jordi Mayné](https://github.com/maynej) des de Mechatronic Study maynejordi@hotmail.com <img src="Imatges/Logo3senseFons.png" width="50" />
 
 La documentació estarà [en PDF](https://github.com/maynej/Xilofon-robotic/tree/main/DOC/). També amb llengua castellana.
 
