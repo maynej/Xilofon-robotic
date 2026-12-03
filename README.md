@@ -4,9 +4,10 @@ Xilòfon escolar de 25 làmines robotitzat
 
 <img src="Imatges/Xilofon.png" width="300/" /> <img src="Imatges/Xilofon2.jpg" width="400/" />
 
-<a href="Imatges/XilifonVideo.mp4">
- 
-</a>
+<video width="400" controls>
+  <source src="Imatges/XilifonVideo.mp4" type="video/mp4">
+  El teu navegador no suporta la reproducció de vídeo.
+</video>
 
 <img src="Imatges/UnderConstruction.png" width="100" />
 
