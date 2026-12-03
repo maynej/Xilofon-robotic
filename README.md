@@ -2,7 +2,9 @@
 
 Xilòfon escolar de 25 làmines robotitzat
 
-<img src="Imatges/Xilofon.png" width="200" /> <img src="Imatges/UnderConstruction.png" width="100" />
+<img src="ImatgesXilofon.png" width="200/" /> <img src="ImatgesXilofon2.jpg" width="200/" />
+
+<img src="Imatges/UnderConstruction.png" width="100" />
 
 Colaboració en el projecte creat per Jordi Gort, professor apasionat per l'educació dels infants.
 
