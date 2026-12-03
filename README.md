@@ -13,11 +13,11 @@ La documentació està [en PDF](https://github.com/maynej/Xilofon-robotic/tree/m
   
 Descripció         | Imatge          | Arxiu STL    
 ------------- | ------------- | ------------- 
-Ansa |![](Xilofon-robotic/Imatges/Ansa.jpg) | [Ansa](Xilofon-robotic/STL/Ansa131.stl)
-Bola Baqueta |![](Xilofon-robotic/Imatges/Bola.png) | [Bola Baqueta](Xilofon-robotic/STL/Bola.stl)
-Colze Baqueta |![](Xilofon-robotic/Imatges/ColzePica.png) | [Colze Baqueta](Xilofon-robotic/STL/ColzePica.stl)
-Braç |![](Xilofon-robotic/Imatges/Braç.png) | [Braç](Xilofon-robotic/STL/Braç.stl)
-Suport Baqueta |![](Xilofon-robotic/Imatges/SuportBaqueta.png) | [Suport Baqueta](Xilofon-robotic/STL/SuportBaqueta.stl)
+Ansa |![](Imatges/Ansa.jpg) | [Ansa](STL/Ansa131.stl)
+Bola Baqueta |![](Imatges/Bola.png) | [Bola Baqueta](STL/Bola.stl)
+Colze Baqueta |![](Imatges/ColzePica.png) | [Colze Baqueta](STL/ColzePica.stl)
+Braç |![](Imatges/Braç.png) | [Braç](STL/Braç.stl)
+Suport Baqueta |![](Imatges/SuportBaqueta.png) | [Suport Baqueta](STL/SuportBaqueta.stl)
  
 ## Llicència
 Creative Commons Attribution-NoComercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)  <img src="Xilofon-robotic/Imatges/CC.png" width="100" />
