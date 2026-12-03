@@ -3,7 +3,7 @@ Xilòfon escolar de 25 làmines robotitzat
 
 Colaboració en el projecte creat per Jordi Gort, professor apasionat per l'educació dels infants.
 
-<img src="Pong/Imatges/Pong" width="200" /> 
+<img src="Xilofon-robotic/Imatges/Pong" width="200" /> 
 
 Realitzat per [Jordi Mayné](https://github.com/maynej) des de Mechatronic Study maynejordi@hotmail.com <img src="Pong/Imatges/Logo3senseFons.png" width="50" />
 
